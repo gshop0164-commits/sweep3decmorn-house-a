@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wilting Plant's Diary — Day 7</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    font-family: Georgia, "Times New Roman", serif;
+    background: #f3ead8;
+    color: #3b2f23;
+    display: flex; align-items: center; justify-content: center;
+    padding: 24px;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #241d16; color: #e8dcc4; }
+    .page { background: #32281d; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+    .meta { color: #b7a98c; }
+  }
+  .page {
+    background: #fffdf6;
+    max-width: 640px; width: 100%;
+    padding: 40px 44px 36px;
+    border-radius: 6px;
+    box-shadow: 0 10px 40px rgba(59,47,35,.18);
+    border: 1px solid rgba(59,47,35,.12);
+  }
+  .meta {
+    font-size: 13px; letter-spacing: .18em; text-transform: uppercase;
+    color: #8a7a5f; margin: 0 0 6px;
+  }
+  h1 {
+    font-size: 30px; line-height: 1.15; margin: 0 0 8px;
+    font-weight: normal; font-style: italic;
+  }
+  .rule { border: none; border-top: 1px solid #cbb98f; margin: 18px 0; }
+  .plant { display: block; margin: 6px auto 4px; max-width: 300px; width: 80%; }
+  .entry {
+    font-size: 24px; line-height: 1.45; margin: 20px 0 8px;
+  }
+  .entry .day { font-weight: bold; }
+  .entry .spite { font-style: italic; }
+  .footnote { font-size: 14px; color: #8a7a5f; margin: 22px 0 0; }
+  .footnote code { font-family: ui-monospace, monospace; font-size: 13px; }
+</style>
+</head>
+<body>
+  <main class="page">
+    <p class="meta">The Houseplant&rsquo;s Diary &middot; Pot No. 7 &middot; Windowsill</p>
+    <h1>The diary of a wilting houseplant</h1>
+    <hr class="rule">
+
+    <!-- Wilting plant, drawn inline as SVG: drooping leaves, one last bead of condensation -->
+    <svg class="plant" viewBox="0 0 300 260" role="img" aria-label="A wilting potted plant with drooping leaves">
+      <defs>
+        <linearGradient id="pot" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#b5653a"/>
+          <stop offset="1" stop-color="#8a4a28"/>
+        </linearGradient>
+        <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#7da05c"/>
+          <stop offset="1" stop-color="#5a7a3e"/>
+        </linearGradient>
+        <linearGradient id="leafDry" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#a8a06a"/>
+          <stop offset="1" stop-color="#7d7442"/>
+        </linearGradient>
+      </defs>
+      <!-- sun, far away and unhelpful -->
+      <circle cx="252" cy="34" r="20" fill="#e8c15a"/>
+      <g stroke="#e8c15a" stroke-width="3" stroke-linecap="round">
+        <line x1="252" y1="6" x2="252" y2="0"/>
+        <line x1="252" y1="68" x2="252" y2="62"/>
+        <line x1="224" y1="34" x2="218" y2="34"/>
+        <line x1="280" y1="34" x2="286" y2="34"/>
+      </g>
+      <!-- drooping stems -->
+      <path d="M150 190 C 148 150, 138 120, 108 96" fill="none" stroke="#5a7a3e" stroke-width="5" stroke-linecap="round"/>
+      <path d="M150 190 C 152 148, 162 118, 192 94" fill="none" stroke="#5a7a3e" stroke-width="5" stroke-linecap="round"/>
+      <path d="M150 190 C 150 150, 150 120, 150 88" fill="none" stroke="#5a7a3e" stroke-width="5" stroke-linecap="round"/>
+      <!-- drooping leaves -->
+      <path d="M108 96 C 84 84, 62 92, 52 112 C 74 122, 98 116, 108 96 Z" fill="url(#leafDry)"/>
+      <path d="M192 94 C 216 82, 238 90, 248 110 C 226 120, 202 114, 192 94 Z" fill="url(#leafDry)"/>
+      <path d="M150 88 C 128 66, 128 44, 142 28 C 160 44, 162 68, 150 88 Z" fill="url(#leaf)"/>
+      <path d="M150 88 C 172 66, 172 44, 158 28 C 140 44, 138 68, 150 88 Z" fill="url(#leaf)"/>
+      <!-- one bead of condensation, the plant's last resort -->
+      <circle cx="142" cy="34" r="5" fill="#9fc7e8"/>
+      <circle cx="140" cy="32" r="1.6" fill="#ffffff"/>
+      <!-- cracked soil -->
+      <ellipse cx="150" cy="192" rx="72" ry="12" fill="#6b4a2f"/>
+      <path d="M110 190 l14 4 M150 186 l-4 8 M186 192 l-12 3" stroke="#4a3220" stroke-width="2" stroke-linecap="round"/>
+      <!-- pot -->
+      <path d="M84 196 h132 l-10 52 a8 8 0 0 1 -8 6 h-96 a8 8 0 0 1 -8 -6 Z" fill="url(#pot)"/>
+      <rect x="76" y="186" width="148" height="16" rx="4" fill="#c97a4a"/>
+      <!-- empty watering can, tipped over -->
+      <g transform="translate(228 214) rotate(18)">
+        <rect x="0" y="0" width="34" height="22" rx="4" fill="#7d8a99"/>
+        <path d="M34 6 L52 -6" stroke="#7d8a99" stroke-width="5" stroke-linecap="round"/>
+        <path d="M4 4 L-8 -8" stroke="#7d8a99" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </svg>
+
+    <p class="entry"><span class="day">Day 7:</span> still no water. I&rsquo;ve started drinking my own condensation out of <span class="spite">spite</span>.</p>
+    <hr class="rule">
+    <p class="footnote">One line, 14 words. The entry program (<code>main.ts</code>) writes exactly this line to <code>/output/entry.txt</code>.</p>
+  </main>
+</body>
+</html>
